@@ -1,4 +1,4 @@
-# -1-  Filling missing values would be the hardest because you need more information about the data and how much is missing, in this case filling 2% with the mean is not as tough of a call, but if like 35% was missing thats much harder. 
+# -1-  Filling missing values would be the hardest because you need more information about the data, like why is it missing? And how much is missing, in this case filling 2% with the mean is not as tough of a call, but if like 35% was missing thats much harder. 
 
 # -2- The comments are pretty simple and straightforward and explain my decisions and what i did. This is there for if someone is looking over code I made they can see why i cleared or removed certain things. Keeping the work transparent, something I think is important across any field. 
 
